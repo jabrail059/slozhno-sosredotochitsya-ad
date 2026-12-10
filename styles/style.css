@@ -165,6 +165,10 @@
   margin-block-end: 20px;
 }
 
+.section-how__articles-list .title {
+  font-weight: normal;
+}
+
 .link {
   text-decoration: none;
   text-shadow: 2px 2px 0 var(--accent-color);
@@ -232,6 +236,7 @@
 
   .header__title {
     inline-size: min(50%, 491px);
+    max-inline-size: none;
   }
 
   .main {
@@ -282,7 +287,8 @@
   }
 
   .section:not(.section-gallery) {
-    column-gap: 30px;
+    grid-template-columns: minmax(0, 315px) minmax(0, 1fr);
+    column-gap: 20px;
   }
 
   .section-what__articles-list {
